@@ -1,19 +1,8 @@
 <!doctype html>
-<html lang="ru">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>Башня испытаний — Первый этаж</title>
-<link rel="stylesheet" href="style.css">
-<script src="https://cdn.babylonjs.com/babylon.js"></script>
-<script src="https://cdn.babylonjs.com/loaders/babylonjs.loaders.min.js"></script>
-</head>
-<body>
-<canvas id="renderCanvas"></canvas>
-<div id="hud"><div class="brand">БАШНЯ ИСПЫТАНИЙ <span>ПЕРВЫЙ ЭТАЖ · ПЕРВОБЫТНЫЙ МИР</span></div><div class="stats"><span id="score">Знания: 0</span><span id="tasks">Изучено: 0 / 3</span></div></div>
-<div id="intro" class="panel"><p class="eyebrow">ИСТОРИЧЕСКАЯ VR-ЭКСПЕДИЦИЯ</p><h1>Первобытный мир</h1><p>Исследуйте пещеру, изучите древние орудия и узнайте, как люди научились добывать огонь.</p><button id="start">НАЧАТЬ ИССЛЕДОВАНИЕ</button><small>ПК: WASD — движение · мышь — обзор · E — взаимодействие<br>VR: нажмите «Войти в VR» в правом нижнем углу</small></div>
-<div id="info" class="panel hidden"><button id="closeInfo" class="x">×</button><p class="eyebrow" id="infoTag">ЭКСПОНАТ</p><h2 id="infoTitle"></h2><p id="infoText"></p><button id="learn">ИЗУЧИТЬ</button></div>
-<div id="quiz" class="panel hidden"><p class="eyebrow">ПРОВЕРКА ЗНАНИЙ</p><h2>Какой материал чаще всего использовали для изготовления режущих орудий в каменном веке?</h2><div class="answers"><button data-answer="0">Медь</button><button data-answer="1">Кремень</button><button data-answer="2">Железо</button></div><p id="quizResult"></p></div>
-<div id="bottom"><span id="hint">Осмотритесь и найдите отмеченные места.</span><button id="vr">Войти в VR</button><button id="testBtn">Испытание</button></div>
-<div id="loading">Загрузка 3D-мира…</div>
-<script src="game.js"></script>
-</body></html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Башня испытаний — Первобытный мир</title><link rel="stylesheet" href="style.css"><script src="https://cdn.babylonjs.com/babylon.js"></script><script src="https://cdn.babylonjs.com/loaders/babylonjs.loaders.min.js"></script></head>
+<body><canvas id="renderCanvas"></canvas>
+<header><div class="brand">БАШНЯ ИСПЫТАНИЙ <span>ЭТАЖ 1 · ПЕРВОБЫТНЫЙ МИР</span></div><div class="stats"><span id="score">Знания: 0</span><span id="tasks">Изучено: 0 / 3</span></div></header>
+<section id="intro" class="panel"><div class="eyebrow">ИСТОРИЧЕСКАЯ VR-ЭКСПЕДИЦИЯ</div><h1>Первобытный мир</h1><p>Исследуйте пещеру. Подойдите к костру, изучите каменные орудия и наскальные рисунки. Найдите все три учебные точки и пройдите испытание.</p><button id="start">НАЧАТЬ ИССЛЕДОВАНИЕ</button><small>ПК: WASD — движение · мышь — обзор · Shift — бег · E — изучить<br>VR: левый стик — движение · правый — поворот · кнопка VR — вход</small></section>
+<section id="info" class="panel hidden"><button id="closeInfo" class="x">×</button><div class="eyebrow" id="infoTag">ЭКСПОНАТ</div><h2 id="infoTitle"></h2><p id="infoText"></p><button id="learn">ЗАПОМНИЛ(А)</button></section>
+<section id="quiz" class="panel hidden"><div class="eyebrow">ИСПЫТАНИЕ ПЕРВОГО ЭТАЖА</div><h2>Какой камень особенно часто использовали для изготовления острых режущих орудий?</h2><div class="answers"><button data-answer="0">Гранит</button><button data-answer="1">Кремень</button><button data-answer="2">Мрамор</button></div><p id="quizResult"></p></section>
+<footer><span id="hint">Найдите светящиеся учебные точки в пещере.</span><button id="vr">Войти в VR</button><button id="testBtn">Испытание</button></footer><div id="loading">Загрузка пещеры…</div><script src="game.js"></script></body></html>
